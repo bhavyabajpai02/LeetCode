@@ -55,6 +55,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [1260-shift-2d-grid](https://github.com/bhavyabajpai02/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/bhavyabajpai02/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1331-rank-transform-of-an-array](https://github.com/bhavyabajpai02/LeetCode/tree/master/1331-rank-transform-of-an-array) |
+| [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhavyabajpai02/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/bhavyabajpai02/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/bhavyabajpai02/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -462,6 +463,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [0264-ugly-number-ii](https://github.com/bhavyabajpai02/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/bhavyabajpai02/LeetCode/tree/master/0279-perfect-squares) |
 | [0486-predict-the-winner](https://github.com/bhavyabajpai02/LeetCode/tree/master/0486-predict-the-winner) |
+| [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/bhavyabajpai02/LeetCode/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/bhavyabajpai02/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/bhavyabajpai02/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -508,6 +510,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | ------- |
 | [0622-design-circular-queue](https://github.com/bhavyabajpai02/LeetCode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/bhavyabajpai02/LeetCode/tree/master/0707-design-linked-list) |
+| [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Queue
 |  |
 | ------- |
@@ -600,6 +603,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/bhavyabajpai02/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/bhavyabajpai02/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/bhavyabajpai02/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/bhavyabajpai02/LeetCode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Monotonic Queue
@@ -660,4 +664,8 @@ This repository is regularly updated with all the LeetCode problems I solve star
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/bhavyabajpai02/LeetCode/tree/master/0743-network-delay-time) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
