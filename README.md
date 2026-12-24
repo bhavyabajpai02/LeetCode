@@ -682,4 +682,8 @@ This repository is regularly updated with all the LeetCode problems I solve star
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0476-number-complement](https://github.com/bhavyabajpai02/LeetCode/tree/master/0476-number-complement) |
 <!---LeetCode Topics End-->
