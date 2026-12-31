@@ -597,6 +597,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [0547-number-of-provinces](https://github.com/bhavyabajpai02/LeetCode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/bhavyabajpai02/LeetCode/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/bhavyabajpai02/LeetCode/tree/master/0743-network-delay-time) |
+| [1791-find-center-of-star-graph](https://github.com/bhavyabajpai02/LeetCode/tree/master/1791-find-center-of-star-graph) |
 ## Binary Lifting
 |  |
 | ------- |
