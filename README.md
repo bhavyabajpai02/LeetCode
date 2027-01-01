@@ -460,6 +460,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bhavyabajpai02/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/bhavyabajpai02/LeetCode/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/bhavyabajpai02/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-number-of-matching-subsequences](https://github.com/bhavyabajpai02/LeetCode/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/bhavyabajpai02/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -699,4 +700,8 @@ This repository is regularly updated with all the LeetCode problems I solve star
 |  |
 | ------- |
 | [0476-number-complement](https://github.com/bhavyabajpai02/LeetCode/tree/master/0476-number-complement) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bhavyabajpai02/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
