@@ -76,6 +76,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [3483-unique-3-digit-even-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/bhavyabajpai02/LeetCode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bhavyabajpai02/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/bhavyabajpai02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/bhavyabajpai02/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Greedy
 |  |
@@ -128,6 +129,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/bhavyabajpai02/LeetCode/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3483-unique-3-digit-even-numbers](https://github.com/bhavyabajpai02/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/bhavyabajpai02/LeetCode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/bhavyabajpai02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -150,6 +152,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [2225-find-players-with-zero-or-one-losses](https://github.com/bhavyabajpai02/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2747-count-zero-request-servers](https://github.com/bhavyabajpai02/LeetCode/tree/master/2747-count-zero-request-servers) |
 | [3731-find-missing-elements](https://github.com/bhavyabajpai02/LeetCode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/bhavyabajpai02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -446,6 +449,7 @@ This repository is regularly updated with all the LeetCode problems I solve star
 | [0844-backspace-string-compare](https://github.com/bhavyabajpai02/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1260-shift-2d-grid](https://github.com/bhavyabajpai02/LeetCode/tree/master/1260-shift-2d-grid) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/bhavyabajpai02/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3842-toggle-light-bulbs](https://github.com/bhavyabajpai02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
